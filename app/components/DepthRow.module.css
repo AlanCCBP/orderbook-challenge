@@ -1,0 +1,23 @@
+.row {
+  position: relative;
+  display: flex;
+  justify-content: space-between;
+  font-size: 12px;
+}
+
+.bar {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  opacity: 0.2;
+}
+
+.bar.bid {
+  background: green;
+  left: 0;
+}
+
+.bar.ask {
+  background: red;
+  right: 0;
+}

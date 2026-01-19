@@ -1,0 +1,35 @@
+.container {
+  border: 1px solid #222;
+  padding: 12px;
+  width: 420px;
+  background: #0b0e11;
+  color: #eaecef;
+  font-family: monospace;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.symbol {
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.status {
+  font-size: 12px;
+  opacity: 0.7;
+}
+
+.stats {
+  display: flex;
+  gap: 12px;
+  margin: 8px 0;
+  font-size: 13px;
+}
+
+.spread {
+  font-weight: bold;
+}
